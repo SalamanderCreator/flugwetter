@@ -17,6 +17,7 @@ zeit,ort,quelle,station,intervall_min,wind,boeen,richtung,temp,taupunkt,rf,niede
 2026-11-28T19:20,arso_kanin,arso,KANIN_,30,12.0,29.0,302,-3.7,-10.1,61,0.0,,0,,,,,,,,
 2026-11-28T20:10,arso_kanin,arso,KANIN_,30,17.0,34.0,19,-3.4,-10.5,58,0.0,,0,,,,,,,,
 2026-11-28T21:10,arso_kanin,arso,KANIN_,30,24.0,35.0,37,-2.0,-13.2,42,0.0,,0,,,,,,,,
+2026-11-28T22:10,arso_kanin,arso,KANIN_,30,22.0,38.0,28,-3.5,-10.6,58,0.0,,0,,,,,,,,
 2026-11-28T00:20,arso_vogel,arso,VOGEL_,30,5.0,9.0,46,-6.3,-7.1,94,0.0,,0,,,,,,,,
 2026-11-28T01:40,arso_vogel,arso,VOGEL_,30,4.0,7.0,51,-6.7,-7.4,95,0.0,,0,,,,,,,,
 2026-11-28T03:20,arso_vogel,arso,VOGEL_,30,10.0,20.0,119,-6.7,-7.9,91,0.0,,0,,,,,,,,
@@ -34,3 +35,4 @@ zeit,ort,quelle,station,intervall_min,wind,boeen,richtung,temp,taupunkt,rf,niede
 2026-11-28T19:20,arso_vogel,arso,VOGEL_,30,8.0,16.0,115,-4.6,-5.1,96,0.0,,0,,,,,,,,
 2026-11-28T20:10,arso_vogel,arso,VOGEL_,30,8.0,15.0,108,-4.7,-5.4,95,0.0,,0,,,,,,,,
 2026-11-28T21:10,arso_vogel,arso,VOGEL_,30,9.0,15.0,103,-4.5,-5.3,94,0.0,,0,,,,,,,,
+2026-11-28T22:10,arso_vogel,arso,VOGEL_,30,9.0,16.0,69,-4.1,-4.9,94,0.0,,0,,,,,,,,
