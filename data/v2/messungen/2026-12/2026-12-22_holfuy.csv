@@ -1,0 +1,4 @@
+zeit,ort,quelle,station,intervall_min,wind,boeen,richtung,temp,taupunkt,rf,niederschlag,sonne_min,strahlung,druck,druck_meer,bewoelkung,sicht_km,wolkenbasis1,wolkenmenge1,wolkenbasis2,wolkenmenge2
+2026-12-22T21:00,hol_2043,holfuy,2043,15,1,5,241,1.7,,,,,,,,,,,,,
+2026-12-22T22:00,hol_2043,holfuy,2043,15,3,8,257,1.6,,,,,,,,,,,,,
+2026-12-22T23:00,hol_2043,holfuy,2043,15,,,,,,,,,,,,,,,,,
