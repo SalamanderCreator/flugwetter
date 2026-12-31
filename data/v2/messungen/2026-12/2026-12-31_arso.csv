@@ -1,3 +1,5 @@
 zeit,ort,quelle,station,intervall_min,wind,boeen,richtung,temp,taupunkt,rf,niederschlag,sonne_min,strahlung,druck,druck_meer,bewoelkung,sicht_km,wolkenbasis1,wolkenmenge1,wolkenbasis2,wolkenmenge2
 2026-12-31T07:00,arso_kanin,arso,KANIN_,30,40.0,68.0,224,-3.3,-3.8,96,0.3,,0,,,,,,,,
+2026-12-31T15:30,arso_kanin,arso,KANIN_,30,46.0,83.0,226,-2.2,-2.6,97,0.3,,0,,,,,,,,
 2026-12-31T07:00,arso_vogel,arso,VOGEL_,30,12.0,41.0,269,0.9,0.0,94,1.2,,0,,,,,,,,
+2026-12-31T15:30,arso_vogel,arso,VOGEL_,30,11.0,28.0,326,1.7,0.7,93,3.1,,0,,,,,,,,
